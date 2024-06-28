@@ -1,1 +1,1 @@
-Welcome to the beagleeditor wiki!
+Welcome to the BeagleEditor wiki!
