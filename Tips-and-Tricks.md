@@ -5,5 +5,6 @@
 3. I want to put an Easter egg in BeagleEditor. When a new version released, find that Easter egg. Guide: It will be in About page
 4. BeagleEditor terminal is a good way to interactive with BeagleEditor. Without system commands but some of them are available like CD with name "gotodir" or environments
 5. Marketplace not available yet, but when it's available, you can download plugins without going to [BeagleEditor plugins's GitHub repository](https://github.com/MaArasteh/beagleeditor-plugins) or [BeagleEditor marketplace](https://maarasteh.github.io/beagleeditor/marketplace.html)
+6. If you're a Python programmer, you can even write plugin and open a pull request. Just read [Plugins wiki on GitHub](https://github.com/MaArasteh/beagleeditor/wiki/Plugins), write your plugin with the rules from Plugins wiki then open a pull request. Then Done
 
 Nothing, that's it. Happy coding with BeagleEditor :computer:
