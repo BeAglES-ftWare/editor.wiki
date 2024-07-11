@@ -1,3 +1,4 @@
+![Slice 1](https://github.com/MaArasteh/beagleeditor/assets/170086044/838db761-9517-4870-b153-921b857f2989)
 # Tips and Tricks
 1. Did you know that my editor has autocomplete and syntax highlighting. Just save the file with supported programming language then it happens
 2. Plugins are very good. Just put a plugin in "plugins" folder then tada :tada:
