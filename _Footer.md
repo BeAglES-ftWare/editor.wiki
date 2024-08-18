@@ -1,0 +1,1 @@
+BeagleEditor, a minimal editor and free forever
